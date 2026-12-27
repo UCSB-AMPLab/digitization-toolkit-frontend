@@ -1,5 +1,12 @@
 # digitization-toolkit-frontend
 
+**This repository is archived.** The web interface of Captua, the software of the Digitization Toolkit, is now developed in [UCSB-AMPLab/captua](https://github.com/UCSB-AMPLab/captua), in the [`frontend`](https://github.com/UCSB-AMPLab/captua/tree/main/frontend) folder.
+
+The code and its history were moved there in November 2026, for release 0.3.1. Commit ids changed in the move. This repository is kept so that earlier commits and pull requests can still be read.
+
+- Report a problem: [Captua issues](https://github.com/UCSB-AMPLab/captua/issues)
+- Documentation: [captua.org/docs](https://captua.org/docs/)
+
 ## License
 
 Copyright © 2025 UCSB – Archives, Memory & Preservation Lab.
